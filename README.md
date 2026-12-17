@@ -19,3 +19,27 @@ Twitterライクの文章投稿アプリです。
 
 ## 工夫した点
 - **データベース設計**：いいねや返信の機能を入れるためにデータベースの設計を工夫しました。
+
+## ローカル環境での起動方法
+1. Eclipse IDE(WEB対応版)もしくはpleiades All in oneを導入
+
+2. H2Databaseを導入
+
+3. リポジトリをクローン
+``` bash
+git clone https://github.com/Haruki-katachi/tsubuyakiApp.git
+```
+
+4. eclipse IDEにインポート
+
+5. プロジェクトのターゲットランタイムにtomcat10.1を指定
+
+6. H2databaseを起動して組み込みモードで以下のJDBC_URLに接続
+```
+jdbc:h2:~/tsubuyaki_app
+```
+
+7. 以下のSQLを入力して実行
+``` SQL
+
+
