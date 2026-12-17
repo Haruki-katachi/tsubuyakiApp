@@ -44,11 +44,7 @@ public class GoodServlet extends HttpServlet {
 			GoodLogic logic = new GoodLogic();
 			GoodModel good = logic.findOne(accountId, postId);
 			if(good == null) {
-				if(logic.create(accountId, postId) != 1) {
-					//TODO:エラー処理の実装
-					
-					return;
-				}
+				logic.create(accountId, postId);
 				response.sendRedirect("/tsubuyakiApp/Individual?id=" + postId);
 				
 				return;
@@ -59,11 +55,7 @@ public class GoodServlet extends HttpServlet {
 					good.setIsGood(1);
 				}
 				
-				if(logic.update(good) != 1) {
-					//TODO:エラー処理の実装
-					
-					return;
-				}
+				logic.update(good);
 				response.sendRedirect("/tsubuyakiApp/Individual?id=" + postId);
 				
 				return;
