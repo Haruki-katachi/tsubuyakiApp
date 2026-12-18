@@ -71,5 +71,5 @@ CREATE TABLE good_table (
 );
 ```
 
-8. eclipseからLoginServletを実行する。
+8. eclipseからLoginServletをサーバーで実行する。
 
