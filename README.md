@@ -39,7 +39,37 @@ git clone https://github.com/Haruki-katachi/tsubuyakiApp.git
 jdbc:h2:~/tsubuyaki_app
 ```
 
-7. 以下のSQLを入力して実行
+7. 以下のSQL文を入力して実行
 ``` SQL
+CREATE TABLE accounts (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    email VARCHAR(254) NOT NULL,
+    password VARCHAR(20) NOT NULL,
+    name VARCHAR(50) NOT NULL,
+    is_deleted INT NOT NULL DEFAULT 0,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
 
+CREATE TABLE posts (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    account_id INT NOT NULL,
+    item VARCHAR(280) NOT NULL,
+    to_id INT,
+    is_deleted INT NOT NULL DEFAULT 0,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
+
+CREATE TABLE good_table (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    account_id INT NOT NULL,
+    post_id INT NOT NULL,
+    is_good INT NOT NULL DEFAULT 1,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
+```
+
+8. eclipseからLoginServletを実行する。
 
