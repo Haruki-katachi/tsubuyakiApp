@@ -3,8 +3,10 @@
 Twitterライクの文章投稿アプリです。
 
 - スクリーンショット：  
-トップ画面：![画像](/doc/screenshot/img1.png)  
-投稿の個別表示：![画像](/doc/screenshot/img2.png)
+トップ画面  
+![画像](/doc/screenshot/img1.png)  
+投稿の個別表示  
+![画像](/doc/screenshot/img2.png)
 
 ## 開発背景・目的
 書籍で題材になっていて改めて自分で機能を考えて作ってみようと思い作成しました。
